@@ -1,9 +1,9 @@
-package com.elewashy.nexa.downloadbenchmark
+package error404.app.slybrowser.downloadbenchmark
 
-import com.elewashy.nexa.feature.downloads.data.engine.DownloadTask
-import com.elewashy.nexa.feature.downloads.domain.model.DownloadItem
-import com.elewashy.nexa.feature.downloads.domain.model.DownloadStatus
-import com.elewashy.nexa.downloadbenchmark.legacy.DownloadTask as LegacyTask
+import error404.app.slybrowser.feature.downloads.data.engine.DownloadTask
+import error404.app.slybrowser.feature.downloads.domain.model.DownloadItem
+import error404.app.slybrowser.feature.downloads.domain.model.DownloadStatus
+import error404.app.slybrowser.downloadbenchmark.legacy.DownloadTask as LegacyTask
 import com.sun.net.httpserver.HttpServer
 import kotlinx.coroutines.*
 import okhttp3.OkHttpClient

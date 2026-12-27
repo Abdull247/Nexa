@@ -175,7 +175,7 @@ pub fn verify_blake3_segments_core(
 // ── JNI Entry Points ────────────────────────────────────────────────────
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeBlake3Create(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeBlake3Create(
     _env: JNIEnv<'_>,
     _class: JClass<'_>,
 ) -> jlong {
@@ -183,7 +183,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeBlak
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeBlake3UpdateDirect(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeBlake3UpdateDirect(
     env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -229,7 +229,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeBlak
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeBlake3DigestHex(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeBlake3DigestHex(
     env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -247,7 +247,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeBlak
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeBlake3Release(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeBlake3Release(
     _env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -262,7 +262,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeBlak
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeVerifyBlake3Segments(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeVerifyBlake3Segments(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     path: JString<'_>,

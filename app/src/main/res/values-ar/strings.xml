@@ -134,7 +134,7 @@
     <string name="permission_granted">ممنوح</string>
     <string name="permission_grant_named">منح إذن %1$s</string>
     <string name="onboarding_permissions_title">السماح بالوصول</string>
-    <string name="onboarding_permissions_message">امنح هذه الأذونات الآن، أو تخطَّها وسيطلبها Nexa عندما تحتاجها إحدى الميزات.</string>
+    <string name="onboarding_permissions_message">امنح هذه الأذونات الآن، أو تخطَّها وسيطلبها SlyBrowser عندما تحتاجها إحدى الميزات.</string>
     <string name="onboarding_skip_for_now">ليس الآن</string>
     <string name="onboarding_appearance_theme_title">السمة</string>
     <string name="onboarding_welcome_title">مرحبًا بك في %1$s</string>
@@ -211,7 +211,7 @@
     <string name="language_english">الإنجليزية</string>
     <string name="language_arabic">العربية</string>
     <string name="language_french">الفرنسية</string>
-    <string name="app_up_to_date">Nexa محدّث</string>
+    <string name="app_up_to_date">SlyBrowser محدّث</string>
     <string name="github_rate_limit_reached">تم بلوغ الحد الأقصى للطلبات على GitHub، يرجى المحاولة لاحقًا</string>
     <string name="update_available">يتوفر تحديث</string>
     <string name="checking_for_updates">جارٍ التحقق من التحديثات…</string>
@@ -230,7 +230,7 @@
     <string name="show">عرض</string>
     <string name="dismiss">تجاهل</string>
     <string name="never_show_again">عدم الإظهار مرة أخرى</string>
-    <string name="update_available_dialog_description">يتوفر إصدار جديد من Nexa (%s).</string>
+    <string name="update_available_dialog_description">يتوفر إصدار جديد من SlyBrowser (%s).</string>
     <string name="update_checking_manager">التحقق من التحديثات عند الإطلاق</string>
     <string name="update_checking_manager_description">تحقق تلقائيًا من الإصدارات الجديدة عند بدء التطبيق</string>
     <string name="show_update_dialog_on_launch">إظهار رسالة التحديث عند الإطلاق</string>
@@ -242,7 +242,7 @@
     <string name="invalid_date">تاريخ غير صالح</string>
     <string name="about_app_name">حول %s</string>
     <string name="about">حول</string>
-    <string name="nexa_description">Nexa متصفح سريع يركز على الخصوصية ومصمم لبث السينما المصرية والعربية. يتضمن مانع إعلانات مدمجًا ومدير تنزيلات ذكيًا وتجربة تصفح نظيفة.</string>
+    <string name="nexa_description">SlyBrowser متصفح سريع يركز على الخصوصية ومصمم لبث السينما المصرية والعربية. يتضمن مانع إعلانات مدمجًا ومدير تنزيلات ذكيًا وتجربة تصفح نظيفة.</string>
     <string name="project">المشروع</string>
     <string name="report_issue">المشاكل والملاحظات</string>
     <string name="report_issue_description">أبلغ عن الأخطاء أو شارك الاقتراحات على GitHub</string>
@@ -254,7 +254,7 @@
     <string name="community_and_info">المجتمع والمعلومات</string>
     <string name="telegram_channel">قناة Telegram</string>
     <string name="view_source_code">عرض الكود المصدري</string>
-    <string name="view_source_code_description">تصفح وإسهام في مستودع Nexa</string>
+    <string name="view_source_code_description">تصفح وإسهام في مستودع SlyBrowser</string>
     <string name="app_license">ترخيص التطبيق</string>
     <string name="app_license_description">رخصة MIT - راجع التفاصيل في المستودع</string>
     <string name="no_contributors_found">لم يتم العثور على مساهمين</string>
@@ -322,8 +322,8 @@
     <string name="enable_unknown_apps_install">يرجى تفعيل "تثبيت التطبيقات غير المعروفة" ثم الضغط على تثبيت مرة أخرى</string>
     <string name="cannot_open_install_settings">تعذر فتح إعدادات التثبيت: %s</string>
     <string name="install_failed">فشل التثبيت: %s</string>
-    <string name="storage_permission_required_downloads">إذن التخزين مطلوب لحفظ التنزيلات. امنح Nexa إذن "الوصول إلى جميع الملفات" في إعدادات النظام، ثم أعد المحاولة.</string>
-    <string name="notifications_disabled_warning">الإشعارات معطّلة — لن تتمكن من رؤية تقدم التنزيل أو اكتماله. فعّل الإشعارات لتطبيق Nexa لمتابعة تنزيلاتك.</string>
+    <string name="storage_permission_required_downloads">إذن التخزين مطلوب لحفظ التنزيلات. امنح SlyBrowser إذن "الوصول إلى جميع الملفات" في إعدادات النظام، ثم أعد المحاولة.</string>
+    <string name="notifications_disabled_warning">الإشعارات معطّلة — لن تتمكن من رؤية تقدم التنزيل أو اكتماله. فعّل الإشعارات لتطبيق SlyBrowser لمتابعة تنزيلاتك.</string>
     <string name="resume">استئناف</string>
     <string name="pause">إيقاف مؤقت</string>
     <string name="waiting_for_connection">في انتظار الاتصال…</string>
@@ -565,7 +565,7 @@
     <!-- Content blocking -->
     <string name="adblock_page_blocked_title">تم حظر الصفحة</string>
     <string name="adblock_page_blocked_heading">تم حظر هذه الصفحة</string>
-    <string name="adblock_page_blocked_message">منع مانع الإعلانات في Nexa فتح هذه الصفحة لأن إحدى قوائم الفلاتر لديك تصنّفها كإعلان أو أداة تتبّع أو موقع ضار.</string>
+    <string name="adblock_page_blocked_message">منع مانع الإعلانات في SlyBrowser فتح هذه الصفحة لأن إحدى قوائم الفلاتر لديك تصنّفها كإعلان أو أداة تتبّع أو موقع ضار.</string>
     <string name="adblock_page_blocked_details">التفاصيل</string>
     <string name="adblock_page_blocked_address">العنوان</string>
     <string name="adblock_page_blocked_filter">الفلتر المطابق</string>
@@ -608,13 +608,13 @@
     <string name="adblock_next_update">التحقق التالي %1$s</string>
     <string name="adblock_next_update_soon">التحقق التالي قريبًا</string>
     <string name="adblock_update_requires_enabled">شغّل مانع الإعلانات لتحديث الفلاتر</string>
-    <string name="adblock_failed_lists_description">تبقى آخر نسخها العاملة مفعّلة، ويعيد Nexa المحاولة تلقائيًا.</string>
+    <string name="adblock_failed_lists_description">تبقى آخر نسخها العاملة مفعّلة، ويعيد SlyBrowser المحاولة تلقائيًا.</string>
     <string name="adblock_section_rules">قواعدك</string>
     <string name="adblock_custom_rules">القواعد المخصّصة</string>
     <string name="adblock_custom_rules_empty_summary">احظر أو اسمح بما تفوّته القوائم</string>
     <string name="adblock_sites">المواقع</string>
     <string name="adblock_sites_empty_summary">أوقف حظر الإعلانات أو اسمح بالنوافذ المنبثقة لكل موقع</string>
-    <string name="adblock_footer">يستخدم Nexa قوائم فلاتر مكتوبة لـ uBlock Origin وAdblock Plus. تتم كل التصفية على جهازك.</string>
+    <string name="adblock_footer">يستخدم SlyBrowser قوائم فلاتر مكتوبة لـ uBlock Origin وAdblock Plus. تتم كل التصفية على جهازك.</string>
     <string name="adblock_filters_up_to_date">الفلاتر محدَّثة</string>
     <string name="adblock_filters_update_error">تعذّر تحديث الفلاتر. تبقى الفلاتر الحالية مفعّلة.</string>
     <string name="adblock_import_list">استيراد قائمة</string>
@@ -639,7 +639,7 @@
     <string name="adblock_list_updated">حُدِّثت %1$s</string>
     <string name="adblock_list_downloading">في انتظار التنزيل</string>
     <string name="adblock_list_update_failed">فشل التحديث · آخر نسخة عاملة مفعّلة</string>
-    <string name="adblock_list_unavailable">تعذّر التنزيل · سيعيد Nexa المحاولة</string>
+    <string name="adblock_list_unavailable">تعذّر التنزيل · سيعيد SlyBrowser المحاولة</string>
     <string name="adblock_list_disabled">متوقفة</string>
     <string name="adblock_list_enabled">مفعّلة</string>
     <string name="adblock_show_fewer_lists">عرض عدد أقل</string>

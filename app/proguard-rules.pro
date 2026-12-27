@@ -47,8 +47,8 @@
 }
 
 # Keep all model classes used with Gson (field names must be preserved)
--keep class com.elewashy.nexa.feature.downloads.domain.model.** { *; }
--keep class com.elewashy.nexa.feature.media.domain.model.** { *; }
+-keep class error404.app.slybrowser.feature.downloads.domain.model.** { *; }
+-keep class error404.app.slybrowser.feature.media.domain.model.** { *; }
 
 # ================================
 # OkHttp 5.x
@@ -131,7 +131,7 @@
 # the manual JsonObject parse. Keeping them guarantees the serialized field
 # names stay stable across minified versions, so state files written by an
 # older release remain readable after an upgrade.
--keep class com.elewashy.nexa.feature.downloads.data.persistence.PersistedSegment { *; }
+-keep class error404.app.slybrowser.feature.downloads.data.persistence.PersistedSegment { *; }
 
 # ================================
 # Hilt / Dagger (Dependency Injection)

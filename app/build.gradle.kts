@@ -59,13 +59,13 @@ val previewNumber = providers.gradleProperty("previewNumber").orElse("2").get().
 require(previewNumber in 1..998)
 
 android {
-    namespace = "com.elewashy.nexa"
+    namespace = "error404.app.slybrowser"
     compileSdk {
         version = release(37) { minorApiLevel = 2 }
     }
 
     defaultConfig {
-        applicationId = "com.elewashy.nexa"
+        applicationId = "error404.app.slybrowser"
         minSdk = 26
         targetSdk = 37
         versionCode = versionBase + 999
@@ -197,7 +197,7 @@ androidComponents {
         }
         variant.outputs.forEach { output ->
             output.outputFileName.set(output.versionName.map { version ->
-                "Nexa_V$version$suffix.apk"
+                "SlyBrowser_V$version$suffix.apk"
             })
         }
     }

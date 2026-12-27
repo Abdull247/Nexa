@@ -21,7 +21,7 @@
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
 
     <queries>
-        <package android:name="com.elewashy.nexa.prerelease" />
+        <package android:name="error404.app.slybrowser.prerelease" />
     </queries>
 
     <application

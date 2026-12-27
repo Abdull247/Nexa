@@ -238,7 +238,7 @@ val buildRustHostJni = tasks.register<BuildRustHostJniTask>("buildRustHostJni") 
 }
 
 android {
-    namespace = "com.elewashy.nexa.nativebridge"
+    namespace = "error404.app.slybrowser.nativebridge"
     compileSdk {
         version = release(37) { minorApiLevel = 2 }
     }

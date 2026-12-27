@@ -12,33 +12,33 @@
 # Baseline Profile Gradle plugin and a Macrobenchmark startup journey on a device.
 
 # Application, Hilt components and other top-level classes.
-HSPLcom/elewashy/nexa/*;->**(**)**
-Lcom/elewashy/nexa/*;
+HSPLerror404/app/slybrowser/*;->**(**)**
+Lerror404/app/slybrowser/*;
 
 # Launcher Activity, browser state and WebView clients.
-HSPLcom/elewashy/nexa/feature/browser/presentation/**;->**(**)**
-Lcom/elewashy/nexa/feature/browser/presentation/**;
-HSPLcom/elewashy/nexa/feature/browser/domain/**;->**(**)**
-Lcom/elewashy/nexa/feature/browser/domain/**;
+HSPLerror404/app/slybrowser/feature/browser/presentation/**;->**(**)**
+Lerror404/app/slybrowser/feature/browser/presentation/**;
+HSPLerror404/app/slybrowser/feature/browser/domain/**;->**(**)**
+Lerror404/app/slybrowser/feature/browser/domain/**;
 
 # Tab workspace restore (read while the splash screen is held).
-HSPLcom/elewashy/nexa/feature/browser/data/tabs/**;->**(**)**
-Lcom/elewashy/nexa/feature/browser/data/tabs/**;
-HSPLcom/elewashy/nexa/feature/browser/domain/tabs/**;->**(**)**
-Lcom/elewashy/nexa/feature/browser/domain/tabs/**;
+HSPLerror404/app/slybrowser/feature/browser/data/tabs/**;->**(**)**
+Lerror404/app/slybrowser/feature/browser/data/tabs/**;
+HSPLerror404/app/slybrowser/feature/browser/domain/tabs/**;->**(**)**
+Lerror404/app/slybrowser/feature/browser/domain/tabs/**;
 
 # First-launch onboarding.
-HSPLcom/elewashy/nexa/feature/onboarding/**;->**(**)**
-Lcom/elewashy/nexa/feature/onboarding/**;
+HSPLerror404/app/slybrowser/feature/onboarding/**;->**(**)**
+Lerror404/app/slybrowser/feature/onboarding/**;
 
 # Ad blocking: compiled engine snapshot restore and per-request matching.
-HSPLcom/elewashy/nexa/feature/adblock/data/**;->**(**)**
-Lcom/elewashy/nexa/feature/adblock/data/**;
+HSPLerror404/app/slybrowser/feature/adblock/data/**;->**(**)**
+Lerror404/app/slybrowser/feature/adblock/data/**;
 
 # Preferences, dispatchers, networking, and other shared infrastructure.
-HSPLcom/elewashy/nexa/core/**;->**(**)**
-Lcom/elewashy/nexa/core/**;
+HSPLerror404/app/slybrowser/core/**;->**(**)**
+Lerror404/app/slybrowser/core/**;
 
 # Theme, startup gate, navigation host, browser chrome and adaptive layout.
-HSPLcom/elewashy/nexa/ui/**;->**(**)**
-Lcom/elewashy/nexa/ui/**;
+HSPLerror404/app/slybrowser/ui/**;->**(**)**
+Lerror404/app/slybrowser/ui/**;

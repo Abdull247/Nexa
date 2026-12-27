@@ -24,5 +24,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Nexa"
+rootProject.name = "SlyBrowser"
 include(":app", ":adblock-native")

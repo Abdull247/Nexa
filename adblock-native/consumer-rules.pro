@@ -1,3 +1,3 @@
--keep class com.elewashy.nexa.nativebridge.** {
+-keep class error404.app.slybrowser.nativebridge.** {
     native <methods>;
 }

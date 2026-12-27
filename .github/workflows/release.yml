@@ -53,12 +53,12 @@ jobs:
         run: |
           version=${RELEASE_TAG#v}
           apk_root=app/build/outputs/apk
-          base=com.elewashy.nexa
+          base=error404.app.slybrowser
           tools="$ANDROID_HOME/build-tools/37.0.0"
           # Public certificate fingerprint from the distributed v1.4.2 APK.
           signer=475a64a5bba4d334fe72e7900d651c7ddff83e87f2fc5ffeeeac8757c31069c8
           collect() {
-            local apk="$apk_root/$1/release/Nexa_V$version$2.apk"
+            local apk="$apk_root/$1/release/SlyBrowser_V$version$2.apk"
             "$tools/apksigner" verify --print-certs "$apk" | grep -F "certificate SHA-256 digest: $signer"
             metadata=$("$tools/aapt2" dump badging "$apk")
             grep -F "package: name='$3'" <<< "$metadata"

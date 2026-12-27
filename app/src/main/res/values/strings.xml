@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Nexa</string>
+    <string name="app_name" translatable="false">SlyBrowser</string>
     <string name="search_or_enter_address">Search or type URL</string>
     <string name="edit_url">Edit current URL</string>
     <string name="copy_url">Copy URL</string>
@@ -149,7 +149,7 @@
     <string name="permission_granted">Granted</string>
     <string name="permission_grant_named">Grant %1$s</string>
     <string name="onboarding_permissions_title">Allow access</string>
-    <string name="onboarding_permissions_message">Grant these now, or skip and Nexa will ask when a feature needs them.</string>
+    <string name="onboarding_permissions_message">Grant these now, or skip and SlyBrowser will ask when a feature needs them.</string>
     <string name="onboarding_skip_for_now">Skip for now</string>
     <string name="onboarding_appearance_theme_title">Theme</string>
     <!-- Onboarding (first launch only) -->
@@ -241,7 +241,7 @@
     <string name="language_french">French</string>
 
     <!-- Settings — Updates section -->
-    <string name="app_up_to_date">Nexa is up to date</string>
+    <string name="app_up_to_date">SlyBrowser is up to date</string>
     <string name="github_rate_limit_reached">GitHub rate limit reached, please try again later</string>
     <string name="update_available">Update available</string>
     <string name="checking_for_updates">Checking for updates…</string>
@@ -264,7 +264,7 @@
     <string name="show">Show</string>
     <string name="dismiss">Dismiss</string>
     <string name="never_show_again">Never show again</string>
-    <string name="update_available_dialog_description">A new version of Nexa (%s) is available.</string>
+    <string name="update_available_dialog_description">A new version of SlyBrowser (%s) is available.</string>
 
     <!-- Update settings -->
     <string name="update_checking_manager">Check for updates on launch</string>
@@ -290,7 +290,7 @@
     <!-- Settings — About section -->
     <string name="about_app_name">About %s</string>
     <string name="about">About</string>
-    <string name="nexa_description">Nexa is a fast, privacy-focused browser with a built-in ad blocker, smart download manager, and a clean browsing experience.</string>
+    <string name="nexa_description">SlyBrowser is a fast, privacy-focused browser with a built-in ad blocker, smart download manager, and a clean browsing experience.</string>
     <string name="linkedin" translatable="false">LinkedIn</string>
     <string name="github" translatable="false">GitHub</string>
     <string name="project">Project</string>
@@ -304,7 +304,7 @@
     <string name="community_and_info">Community &amp; Info</string>
     <string name="telegram_channel">Telegram Channel</string>
     <string name="view_source_code">View Source Code</string>
-    <string name="view_source_code_description">Browse and contribute to the Nexa repository</string>
+    <string name="view_source_code_description">Browse and contribute to the SlyBrowser repository</string>
     <string name="app_license">App License</string>
     <string name="app_license_description">MIT License - See details in repository</string>
     <string name="no_contributors_found">No contributors found</string>
@@ -364,8 +364,8 @@
     <string name="enable_unknown_apps_install">Please enable "Install unknown apps" then tap Install again</string>
     <string name="cannot_open_install_settings">Cannot open install settings: %s</string>
     <string name="install_failed">Install failed: %s</string>
-    <string name="storage_permission_required_downloads">Storage permission is required to save downloads. Grant \"All files access\" to Nexa in system settings, then retry.</string>
-    <string name="notifications_disabled_warning">Notifications are turned off — you won\'t see download progress or completion. Enable notifications for Nexa to follow your downloads.</string>
+    <string name="storage_permission_required_downloads">Storage permission is required to save downloads. Grant \"All files access\" to SlyBrowser in system settings, then retry.</string>
+    <string name="notifications_disabled_warning">Notifications are turned off — you won\'t see download progress or completion. Enable notifications for SlyBrowser to follow your downloads.</string>
     <string name="resume">Resume</string>
     <string name="pause">Pause</string>
     <string name="waiting_for_connection">Waiting for connection…</string>
@@ -575,7 +575,7 @@
     <!-- Content blocking -->
     <string name="adblock_page_blocked_title">Page blocked</string>
     <string name="adblock_page_blocked_heading">This page was blocked</string>
-    <string name="adblock_page_blocked_message">Nexa\'s ad blocker stopped this page from opening because one of your filter lists marks it as an ad, tracker or malicious site.</string>
+    <string name="adblock_page_blocked_message">SlyBrowser\'s ad blocker stopped this page from opening because one of your filter lists marks it as an ad, tracker or malicious site.</string>
     <string name="adblock_page_blocked_details">Details</string>
     <string name="adblock_page_blocked_address">Address</string>
     <string name="adblock_page_blocked_filter">Matching filter</string>
@@ -618,13 +618,13 @@
     <string name="adblock_next_update">Next check %1$s</string>
     <string name="adblock_next_update_soon">Next check soon</string>
     <string name="adblock_update_requires_enabled">Turn on the ad blocker to update filters</string>
-    <string name="adblock_failed_lists_description">Their last working versions stay active. Nexa retries automatically.</string>
+    <string name="adblock_failed_lists_description">Their last working versions stay active. SlyBrowser retries automatically.</string>
     <string name="adblock_section_rules">Your rules</string>
     <string name="adblock_custom_rules">Custom rules</string>
     <string name="adblock_custom_rules_empty_summary">Block or allow what the lists miss</string>
     <string name="adblock_sites">Sites</string>
     <string name="adblock_sites_empty_summary">Turn off ad blocking or allow pop-ups per site</string>
-    <string name="adblock_footer">Nexa uses filter lists written for uBlock Origin and Adblock Plus. All filtering happens on your device.</string>
+    <string name="adblock_footer">SlyBrowser uses filter lists written for uBlock Origin and Adblock Plus. All filtering happens on your device.</string>
     <string name="adblock_filters_up_to_date">Filters are up to date</string>
     <string name="adblock_filters_update_error">Couldn’t update filters. The current filters stay active.</string>
     <string name="adblock_import_list">Import list</string>
@@ -649,7 +649,7 @@
     <string name="adblock_list_updated">updated %1$s</string>
     <string name="adblock_list_downloading">Waiting to download</string>
     <string name="adblock_list_update_failed">Update failed · last working version active</string>
-    <string name="adblock_list_unavailable">Couldn’t download · Nexa will retry</string>
+    <string name="adblock_list_unavailable">Couldn’t download · SlyBrowser will retry</string>
     <string name="adblock_list_disabled">Off</string>
     <string name="adblock_list_enabled">On</string>
     <string name="adblock_show_fewer_lists">Show fewer</string>

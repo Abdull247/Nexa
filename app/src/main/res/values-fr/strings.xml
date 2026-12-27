@@ -134,7 +134,7 @@
     <string name="permission_granted">Autorisé</string>
     <string name="permission_grant_named">Autoriser : %1$s</string>
     <string name="onboarding_permissions_title">Autoriser l’accès</string>
-    <string name="onboarding_permissions_message">Accordez-les maintenant, ou passez : Nexa les demandera quand une fonctionnalité en aura besoin.</string>
+    <string name="onboarding_permissions_message">Accordez-les maintenant, ou passez : SlyBrowser les demandera quand une fonctionnalité en aura besoin.</string>
     <string name="onboarding_skip_for_now">Plus tard</string>
     <string name="onboarding_appearance_theme_title">Thème</string>
     <string name="onboarding_welcome_title">Bienvenue dans %1$s</string>
@@ -211,7 +211,7 @@
     <string name="language_english">Anglais</string>
     <string name="language_arabic">Arabe</string>
     <string name="language_french">Français</string>
-    <string name="app_up_to_date">Nexa est à jour</string>
+    <string name="app_up_to_date">SlyBrowser est à jour</string>
     <string name="github_rate_limit_reached">Limite de requêtes GitHub atteinte, veuillez réessayer plus tard</string>
     <string name="update_available">Mise à jour disponible</string>
     <string name="checking_for_updates">Recherche de mises à jour…</string>
@@ -230,7 +230,7 @@
     <string name="show">Afficher</string>
     <string name="dismiss">Ignorer</string>
     <string name="never_show_again">Ne plus afficher</string>
-    <string name="update_available_dialog_description">Une nouvelle version de Nexa (%s) est disponible.</string>
+    <string name="update_available_dialog_description">Une nouvelle version de SlyBrowser (%s) est disponible.</string>
     <string name="update_checking_manager">Vérifier les mises à jour au démarrage</string>
     <string name="update_checking_manager_description">Vérifier automatiquement les nouvelles versions au démarrage de l\'application</string>
     <string name="show_update_dialog_on_launch">Afficher le message de mise à jour au démarrage</string>
@@ -242,7 +242,7 @@
     <string name="invalid_date">Date invalide</string>
     <string name="about_app_name">À propos de %s</string>
     <string name="about">À propos</string>
-    <string name="nexa_description">Nexa est un navigateur rapide axé sur la confidentialité, conçu pour le streaming de cinéma égyptien et arabe. Il inclut un bloqueur de publicités intégré, un gestionnaire de téléchargements intelligent et une expérience de navigation épurée.</string>
+    <string name="nexa_description">SlyBrowser est un navigateur rapide axé sur la confidentialité, conçu pour le streaming de cinéma égyptien et arabe. Il inclut un bloqueur de publicités intégré, un gestionnaire de téléchargements intelligent et une expérience de navigation épurée.</string>
     <string name="project">Projet</string>
     <string name="report_issue">Problèmes et commentaires</string>
     <string name="report_issue_description">Signalez des bugs ou partagez des suggestions sur GitHub</string>
@@ -254,7 +254,7 @@
     <string name="community_and_info">Communauté et informations</string>
     <string name="telegram_channel">Chaîne Telegram</string>
     <string name="view_source_code">Voir le code source</string>
-    <string name="view_source_code_description">Parcourir et contribuer au dépôt Nexa</string>
+    <string name="view_source_code_description">Parcourir et contribuer au dépôt SlyBrowser</string>
     <string name="app_license">Licence de l’application</string>
     <string name="app_license_description">Licence MIT — Voir les détails dans le dépôt</string>
     <string name="no_contributors_found">Aucun contributeur trouvé</string>
@@ -313,8 +313,8 @@
     <string name="enable_unknown_apps_install">Veuillez activer « Installer des applications inconnues », puis touchez de nouveau Installer</string>
     <string name="cannot_open_install_settings">Impossible d’ouvrir les paramètres d’installation : %s</string>
     <string name="install_failed">Échec de l’installation : %s</string>
-    <string name="storage_permission_required_downloads">L’accès au stockage est requis pour enregistrer les téléchargements. Accordez « Accès à tous les fichiers » à Nexa dans les paramètres système, puis réessayez.</string>
-    <string name="notifications_disabled_warning">Les notifications sont désactivées — vous ne verrez ni la progression ni la fin de vos téléchargements. Activez les notifications pour Nexa afin de les suivre.</string>
+    <string name="storage_permission_required_downloads">L’accès au stockage est requis pour enregistrer les téléchargements. Accordez « Accès à tous les fichiers » à SlyBrowser dans les paramètres système, puis réessayez.</string>
+    <string name="notifications_disabled_warning">Les notifications sont désactivées — vous ne verrez ni la progression ni la fin de vos téléchargements. Activez les notifications pour SlyBrowser afin de les suivre.</string>
     <string name="resume">Reprendre</string>
     <string name="pause">Pause</string>
     <string name="waiting_for_connection">En attente de connexion…</string>
@@ -529,7 +529,7 @@
     <!-- Content blocking -->
     <string name="adblock_page_blocked_title">Page bloquée</string>
     <string name="adblock_page_blocked_heading">Cette page a été bloquée</string>
-    <string name="adblock_page_blocked_message">Le bloqueur de publicités de Nexa a empêché l\'ouverture de cette page, car l\'une de vos listes de filtres la signale comme publicité, traqueur ou site malveillant.</string>
+    <string name="adblock_page_blocked_message">Le bloqueur de publicités de SlyBrowser a empêché l\'ouverture de cette page, car l\'une de vos listes de filtres la signale comme publicité, traqueur ou site malveillant.</string>
     <string name="adblock_page_blocked_details">Détails</string>
     <string name="adblock_page_blocked_address">Adresse</string>
     <string name="adblock_page_blocked_filter">Filtre correspondant</string>
@@ -571,13 +571,13 @@
     <string name="adblock_next_update">Prochaine vérification : %1$s</string>
     <string name="adblock_next_update_soon">Prochaine vérification imminente</string>
     <string name="adblock_update_requires_enabled">Activez le bloqueur de publicités pour mettre à jour les filtres</string>
-    <string name="adblock_failed_lists_description">Leurs dernières versions fonctionnelles restent actives. Nexa réessaiera automatiquement.</string>
+    <string name="adblock_failed_lists_description">Leurs dernières versions fonctionnelles restent actives. SlyBrowser réessaiera automatiquement.</string>
     <string name="adblock_section_rules">Vos règles</string>
     <string name="adblock_custom_rules">Règles personnalisées</string>
     <string name="adblock_custom_rules_empty_summary">Bloquez ou autorisez ce que les listes ne couvrent pas</string>
     <string name="adblock_sites">Sites</string>
     <string name="adblock_sites_empty_summary">Désactivez le blocage ou autorisez les pop-ups site par site</string>
-    <string name="adblock_footer">Nexa utilise des listes de filtres conçues pour uBlock Origin et Adblock Plus. Tout le filtrage s’effectue sur votre appareil.</string>
+    <string name="adblock_footer">SlyBrowser utilise des listes de filtres conçues pour uBlock Origin et Adblock Plus. Tout le filtrage s’effectue sur votre appareil.</string>
     <string name="adblock_filters_up_to_date">Les filtres sont à jour</string>
     <string name="adblock_filters_update_error">Impossible de mettre à jour les filtres. Les filtres actuels restent actifs.</string>
     <string name="adblock_import_list">Importer une liste</string>
@@ -602,7 +602,7 @@
     <string name="adblock_list_updated">mise à jour %1$s</string>
     <string name="adblock_list_downloading">En attente de téléchargement</string>
     <string name="adblock_list_update_failed">Échec de la mise à jour · dernière version fonctionnelle active</string>
-    <string name="adblock_list_unavailable">Téléchargement impossible · Nexa réessaiera</string>
+    <string name="adblock_list_unavailable">Téléchargement impossible · SlyBrowser réessaiera</string>
     <string name="adblock_list_disabled">Désactivée</string>
     <string name="adblock_list_enabled">Activée</string>
     <string name="adblock_show_fewer_lists">Afficher moins</string>

@@ -117,10 +117,10 @@ Nexa follows Android's official Jetpack Compose and Material 3 guidance:
 
 Centralized motion files:
 
-- `app/src/main/java/com/elewashy/nexa/ui/navigation/AppNavDisplay.kt`
-- `app/src/main/java/com/elewashy/nexa/ui/startup/StartupHost.kt`
-- `app/src/main/java/com/elewashy/nexa/feature/onboarding/presentation/OnboardingScreen.kt`
-- `app/src/main/java/com/elewashy/nexa/ui/theme/Theme.kt`
-- `app/src/main/java/com/elewashy/nexa/ui/components/common/AppOverflowMenu.kt`
-- `app/src/main/java/com/elewashy/nexa/ui/components/common/AppSnackbarHost.kt`
-- `app/src/main/java/com/elewashy/nexa/ui/components/common/AppEmptyState.kt`
+- `app/src/main/java/error404/app/slybrowser/ui/navigation/AppNavDisplay.kt`
+- `app/src/main/java/error404/app/slybrowser/ui/startup/StartupHost.kt`
+- `app/src/main/java/error404/app/slybrowser/feature/onboarding/presentation/OnboardingScreen.kt`
+- `app/src/main/java/error404/app/slybrowser/ui/theme/Theme.kt`
+- `app/src/main/java/error404/app/slybrowser/ui/components/common/AppOverflowMenu.kt`
+- `app/src/main/java/error404/app/slybrowser/ui/components/common/AppSnackbarHost.kt`
+- `app/src/main/java/error404/app/slybrowser/ui/components/common/AppEmptyState.kt`

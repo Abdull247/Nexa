@@ -1,0 +1,44 @@
+package error404.app.slybrowser.feature.update.presentation
+
+import android.util.Log
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import error404.app.slybrowser.feature.update.data.UpdateRepository
+import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.launch
+import javax.inject.Inject
+
+@HiltViewModel
+class ChangelogsViewModel @Inject constructor(
+    private val updateRepository: UpdateRepository,
+) : ViewModel() {
+
+    var uiState by mutableStateOf<ChangelogsUiState>(ChangelogsUiState.Loading)
+        private set
+
+    init {
+        load()
+    }
+
+    private fun load() {
+        viewModelScope.launch {
+            uiState = ChangelogsUiState.Loading
+            uiState = try {
+                ChangelogsUiState.Loaded(updateRepository.getReleases(includePrereleases = false))
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                Log.e(TAG, "Failed to load changelogs", e)
+                ChangelogsUiState.Error(e.message)
+            }
+        }
+    }
+
+    private companion object {
+        const val TAG = "ChangelogsViewModel"
+    }
+}

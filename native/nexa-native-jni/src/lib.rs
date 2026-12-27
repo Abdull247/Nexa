@@ -237,7 +237,7 @@ fn new_jstring(env: &JNIEnv<'_>, s: &str) -> jstring {
 // ── ABI & Lifecycle ─────────────────────────────────────────────────────
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeAbiVersion(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeAbiVersion(
     _env: JNIEnv<'_>,
     _class: JClass<'_>,
 ) -> jint {
@@ -245,7 +245,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeAbiV
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeCreateEmptyEngine(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeCreateEmptyEngine(
     _env: JNIEnv<'_>,
     _class: JClass<'_>,
 ) -> jlong {
@@ -257,7 +257,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeCrea
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeActivateEngine(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeActivateEngine(
     _env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -273,7 +273,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeActi
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeReleaseEngine(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeReleaseEngine(
     _env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -288,7 +288,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeRele
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeCreateCancelToken(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeCreateCancelToken(
     _env: JNIEnv<'_>,
     _class: JClass<'_>,
 ) -> jlong {
@@ -302,7 +302,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeCrea
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeCancelToken(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeCancelToken(
     _env: JNIEnv<'_>,
     _class: JClass<'_>,
     token: jlong,
@@ -317,7 +317,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeCanc
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeReleaseCancelToken(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeReleaseCancelToken(
     _env: JNIEnv<'_>,
     _class: JClass<'_>,
     token: jlong,
@@ -334,7 +334,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeRele
 /// Opens an existing `engine.rkyv` via zero-copy `mmap`.
 /// Returns: `>0` engine handle, `0` if missing/stale key, `-1` if corrupt/unreadable.
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeOpenSnapshot(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeOpenSnapshot(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     path: JString<'_>,
@@ -363,7 +363,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeOpen
 /// atomically (`.tmp` + `rename`) when non-empty, and opens the result via `mmap` (or memory).
 /// Returns: `>0` handle, `-2` if cancelled, `-1` on error.
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeCompileFiles(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeCompileFiles(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     list_paths: JObjectArray<'_>,
@@ -457,7 +457,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeComp
 
 /// In-memory compilation for unit tests and string-based list inputs.
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeCompileStrings(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeCompileStrings(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     list_texts: JObjectArray<'_>,
@@ -491,7 +491,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeComp
 // ── Hot-Path Network Matching ───────────────────────────────────────────
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativePageOptions(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativePageOptions(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -513,7 +513,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativePage
 
 /// Zero-allocation packed return (`MatchOutcome::pack_jni`).
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeMatchRequest(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeMatchRequest(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -556,7 +556,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeMatc
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeMatchDocument(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeMatchDocument(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -581,7 +581,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeMatc
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeMatchPopup(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeMatchPopup(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -605,7 +605,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeMatc
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeIsPopupAllowlisted(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeIsPopupAllowlisted(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -632,7 +632,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeIsPo
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeIsSameSite(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeIsSameSite(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -655,7 +655,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeIsSa
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeFilterText(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeFilterText(
     env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -672,7 +672,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeFilt
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativePureHostnameRule(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativePureHostnameRule(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -712,7 +712,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativePure
 // ── Modifiers, Cosmetics, Stats & Rule Syntax ───────────────────────────
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeRemoveParams(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeRemoveParams(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -732,7 +732,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeRemo
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeCosmeticPayload(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeCosmeticPayload(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -763,7 +763,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeCosm
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeGenericCss(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeGenericCss(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -792,7 +792,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeGene
 
 /// Returns scriptlets for `host` serialized as a JSON array `[["name",["arg1","arg2"]],...]`.
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeScriptletsForHost(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeScriptletsForHost(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -834,7 +834,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeScri
 
 /// Returns engine stats + source counts as `"net|cos|scr\nkey1\tcount1\nkey2\tcount2"`.
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeStatsAndCounts(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeStatsAndCounts(
     env: JNIEnv<'_>,
     _class: JClass<'_>,
     handle: jlong,
@@ -857,7 +857,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeStat
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeClassifyRule(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeClassifyRule(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     rule: JString<'_>,
@@ -872,7 +872,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeClas
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeNormalizeRule(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeNormalizeRule(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     input: JString<'_>,
@@ -892,7 +892,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeNorm
 /// Resolves the registrable domain (eTLD+1) using the embedded Mozilla PSL table (diagnostics/tests only).
 #[cfg(feature = "diagnostics")]
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeRegistrableDomain(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeRegistrableDomain(
     mut env: JNIEnv<'_>,
     _class: JClass<'_>,
     host: JString<'_>,
@@ -912,7 +912,7 @@ pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeRegi
 /// Diagnostic handle table sizes `[standalone_engines, cancel_tokens, blake3_hashers]` (diagnostics/tests only).
 #[cfg(feature = "diagnostics")]
 #[no_mangle]
-pub extern "system" fn Java_com_elewashy_nexa_nativebridge_NexaNative_nativeDebugHandleCounts(
+pub extern "system" fn Java_error404_app_slybrowser_nativebridge_NexaNative_nativeDebugHandleCounts(
     env: JNIEnv<'_>,
     _class: JClass<'_>,
 ) -> jni::sys::jlongArray {
