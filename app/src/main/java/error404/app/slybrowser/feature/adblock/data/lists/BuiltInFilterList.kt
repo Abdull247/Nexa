@@ -40,7 +40,7 @@ enum class BuiltInFilterList(
     NexaFilters(
         cacheFileName = "filters/nexa.txt",
         remoteUrl = "https://raw.githubusercontent.com/elewashy/Nexa/main/web_resources/filters/blocklist.txt",
-        title = "Nexa filters",
+        title = "SlyBrowser filters",
         category = FilterListCategory.Default,
         trusted = true,
         defaultEnabled = true,

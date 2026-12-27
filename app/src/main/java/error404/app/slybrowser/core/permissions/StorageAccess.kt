@@ -15,7 +15,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.net.toUri
 
 /**
- * Write access to the public Downloads/Nexa directory, which the download engine writes with
+ * Write access to the public Downloads/SlyBrowser directory, which the download engine writes with
  * direct file IO. Single source of truth for the download pipeline and the permission UI.
  */
 object StorageAccess {

@@ -66,7 +66,7 @@ class GitHubContributorsRepository @Inject constructor(
     }
 
     private companion object {
-        const val USER_AGENT = "Nexa"
+        const val USER_AGENT = "SlyBrowser"
         const val CONTRIBUTORS_API_URL = "https://api.github.com/repos/elewashy/Nexa/contributors?per_page=30"
     }
 }

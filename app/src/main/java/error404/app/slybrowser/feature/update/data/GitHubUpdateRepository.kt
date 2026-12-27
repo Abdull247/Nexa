@@ -118,7 +118,7 @@ class GitHubUpdateRepository @Inject constructor(
     private fun Request.Builder.githubHeaders(): Request.Builder =
         header("Accept", "application/vnd.github+json")
             .header("X-GitHub-Api-Version", "2022-11-28")
-            .header("User-Agent", "Nexa/${BuildConfig.VERSION_NAME}")
+            .header("User-Agent", "SlyBrowser/${BuildConfig.VERSION_NAME}")
 
     private class CachedReleases(
         val releases: List<GitHubReleaseDto>,

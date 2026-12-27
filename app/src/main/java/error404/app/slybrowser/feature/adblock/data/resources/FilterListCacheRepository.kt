@@ -256,7 +256,7 @@ class FilterListCacheRepository internal constructor(
         const val TAG = "BrowserResources"
         const val ROOT_DIR_NAME = "browser_resources"
         const val PREFS_NAME = "BrowserResourceMetadata"
-        const val USER_AGENT = "Nexa"
+        const val USER_AGENT = "SlyBrowser"
         const val TMP_SUFFIX = ".tmp"
         const val KEY_ETAG = "etag"
         const val KEY_LAST_MODIFIED = "last_modified"

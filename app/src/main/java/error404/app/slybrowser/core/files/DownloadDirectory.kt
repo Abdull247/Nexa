@@ -4,7 +4,7 @@ import android.os.Environment
 import java.io.File
 
 /**
- * Single definition of where Nexa writes downloaded files.
+ * Single definition of where SlyBrowser writes downloaded files.
  *
  * Every layer that touches downloaded files (engine, repository, UI open/share
  * actions, orphan sweeps) resolves paths through this object so the directory
@@ -12,12 +12,12 @@ import java.io.File
  */
 object DownloadDirectory {
     private val folderName = when {
-        error404.app.slybrowser.BuildConfig.DEBUG -> "Nexa Debug"
-        error404.app.slybrowser.BuildConfig.UPDATE_CHANNEL == "prerelease-standalone" -> "Nexa Preview"
-        else -> "Nexa"
+        error404.app.slybrowser.BuildConfig.DEBUG -> "SlyBrowser Debug"
+        error404.app.slybrowser.BuildConfig.UPDATE_CHANNEL == "prerelease-standalone" -> "SlyBrowser Preview"
+        else -> "SlyBrowser"
     }
 
-    /** `Downloads/Nexa` on shared storage. Not guaranteed to exist. */
+    /** `Downloads/SlyBrowser` on shared storage. Not guaranteed to exist. */
     fun root(): File = File(publicDownloads(), folderName)
 
     /** [root], creating it when missing. */

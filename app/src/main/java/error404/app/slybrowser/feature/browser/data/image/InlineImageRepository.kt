@@ -18,7 +18,7 @@ import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.withContext
 
 /**
- * Writes inline (`data:`) images to the shared Pictures/Nexa collection through MediaStore.
+ * Writes inline (`data:`) images to the shared Pictures/SlyBrowser collection through MediaStore.
  *
  * The original encoded bytes are stored as-is, in their own format: no decode/re-encode, so
  * there is no quality loss and transparency survives. On Android 10+ the entry stays
@@ -109,6 +109,6 @@ class InlineImageRepository @Inject constructor(
     }
 
     private companion object {
-        const val SUBFOLDER = "Nexa"
+        const val SUBFOLDER = "SlyBrowser"
     }
 }
